@@ -9,3 +9,9 @@ wheels/
 # Virtual environments
 .venv
 .vscode
+.claude
+
+#Data files
+data/
+*.duckdb
+logs/
